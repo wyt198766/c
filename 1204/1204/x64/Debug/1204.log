@@ -1,0 +1,6 @@
+﻿  0757.c
+C:\Users\20699\source\repos\1204\1204\0757.c(23,5): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\20699\source\repos\1204\1204\0757.c(24,5): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\20699\source\repos\1204\1204\0757.c(25,5): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\20699\source\repos\1204\1204\0757.c(29,12): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  1204.vcxproj -> C:\Users\20699\source\repos\1204\x64\Debug\1204.exe

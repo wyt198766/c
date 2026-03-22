@@ -1,0 +1,4 @@
+﻿  1718.cpp
+C:\Users\20699\source\repos\1222b\1222b\1718.cpp(7,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\20699\source\repos\1222b\1222b\1718.cpp(18,8): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  1222b.vcxproj -> C:\Users\20699\source\repos\1222b\x64\Debug\1222b.exe

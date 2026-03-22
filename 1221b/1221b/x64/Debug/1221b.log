@@ -1,0 +1,3 @@
+﻿  1604.cpp
+C:\Users\20699\source\repos\1221b\1221b\1604.cpp(13,2): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  1221b.vcxproj -> C:\Users\20699\source\repos\1221b\x64\Debug\1221b.exe

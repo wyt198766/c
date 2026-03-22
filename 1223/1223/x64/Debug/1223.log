@@ -1,0 +1,7 @@
+﻿  0845.cpp
+C:\Users\20699\source\repos\1223\1223\0845.cpp(4,18): warning C4305: “初始化”: 从“double”到“float”截断
+C:\Users\20699\source\repos\1223\1223\0845.cpp(4,26): warning C4305: “初始化”: 从“double”到“float”截断
+C:\Users\20699\source\repos\1223\1223\0845.cpp(4,30): warning C4305: “初始化”: 从“double”到“float”截断
+C:\Users\20699\source\repos\1223\1223\0845.cpp(4,34): warning C4305: “初始化”: 从“double”到“float”截断
+C:\Users\20699\source\repos\1223\1223\0845.cpp(4,46): warning C4305: “初始化”: 从“double”到“float”截断
+  1223.vcxproj -> C:\Users\20699\source\repos\1223\x64\Debug\1223.exe

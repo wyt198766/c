@@ -1,0 +1,10 @@
+﻿  1947.cpp
+C:\Users\20699\source\repos\1219m\1219m\1947.cpp(6,9): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“size_t”
+      C:\Users\20699\source\repos\1219m\1219m\1947.cpp(6,9):
+      请考虑在格式字符串中使用“%zd”
+  
+C:\Users\20699\source\repos\1219m\1219m\1947.cpp(7,9): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“size_t”
+      C:\Users\20699\source\repos\1219m\1219m\1947.cpp(7,9):
+      请考虑在格式字符串中使用“%zd”
+  
+  1219m.vcxproj -> C:\Users\20699\source\repos\1219m\x64\Debug\1219m.exe

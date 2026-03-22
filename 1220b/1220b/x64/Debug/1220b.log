@@ -1,0 +1,3 @@
+﻿  0948.cpp
+C:\Users\20699\source\repos\1220b\1220b\0948.cpp(8,3): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  1220b.vcxproj -> C:\Users\20699\source\repos\1220b\x64\Debug\1220b.exe

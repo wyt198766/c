@@ -1,0 +1,4 @@
+﻿  1836.cpp
+C:\Users\20699\source\repos\1130\1130\1836.cpp(10,67): warning C4305: “初始化”: 从“double”到“float”截断
+C:\Users\20699\source\repos\1130\1130\1836.cpp(10,84): warning C4305: “初始化”: 从“double”到“float”截断
+  1130.vcxproj -> C:\Users\20699\source\repos\1130\x64\Debug\1130.exe

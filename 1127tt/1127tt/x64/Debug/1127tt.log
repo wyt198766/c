@@ -1,0 +1,5 @@
+﻿  2223.cpp
+C:\Users\20699\source\repos\1127tt\1127tt\2223.cpp(9,57): warning C4305: “初始化”: 从“double”到“float”截断
+C:\Users\20699\source\repos\1127tt\1127tt\2223.cpp(9,74): warning C4305: “初始化”: 从“double”到“float”截断
+C:\Users\20699\source\repos\1127tt\1127tt\2223.cpp(9,90): warning C4305: “初始化”: 从“double”到“float”截断
+  1127tt.vcxproj -> C:\Users\20699\source\repos\1127tt\x64\Debug\1127tt.exe

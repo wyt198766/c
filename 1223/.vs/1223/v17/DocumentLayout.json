@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\20699\\source\\repos\\1223\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7C0D453-CF2C-4FCD-B18B-6E1C1DF00778}|1223\\1223.vcxproj|C:\\Users\\20699\\source\\repos\\1223\\1223\\0845.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A7C0D453-CF2C-4FCD-B18B-6E1C1DF00778}|1223\\1223.vcxproj|solutionrelative:1223\\0845.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "0845.cpp",
+              "DocumentMoniker": "C:\\Users\\20699\\source\\repos\\1223\\1223\\0845.cpp",
+              "RelativeDocumentMoniker": "1223\\0845.cpp",
+              "ToolTip": "C:\\Users\\20699\\source\\repos\\1223\\1223\\0845.cpp",
+              "RelativeToolTip": "1223\\0845.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-23T00:45:55.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

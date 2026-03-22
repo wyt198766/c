@@ -1,0 +1,14 @@
+﻿  0902.cpp
+C:\Users\20699\source\repos\1219c\1219c\0902.cpp(16,9): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“size_t”
+      C:\Users\20699\source\repos\1219c\1219c\0902.cpp(16,9):
+      请考虑在格式字符串中使用“%zd”
+  
+C:\Users\20699\source\repos\1219c\1219c\0902.cpp(17,9): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“unsigned __int64”
+      C:\Users\20699\source\repos\1219c\1219c\0902.cpp(17,9):
+      请考虑在格式字符串中使用“%lld”
+      C:\Users\20699\source\repos\1219c\1219c\0902.cpp(17,9):
+      请考虑在格式字符串中使用“%Id”
+      C:\Users\20699\source\repos\1219c\1219c\0902.cpp(17,9):
+      请考虑在格式字符串中使用“%I64d”
+  
+  1219c.vcxproj -> C:\Users\20699\source\repos\1219c\x64\Debug\1219c.exe

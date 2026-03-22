@@ -1,0 +1,4 @@
+﻿  1614.cpp
+C:\Users\20699\source\repos\1221c\1221c\1614.cpp(10,48): warning C4305: “初始化”: 从“double”到“float”截断
+C:\Users\20699\source\repos\1221c\1221c\1614.cpp(10,73): warning C4305: “初始化”: 从“double”到“float”截断
+  1221c.vcxproj -> C:\Users\20699\source\repos\1221c\x64\Debug\1221c.exe

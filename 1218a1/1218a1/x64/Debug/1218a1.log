@@ -1,0 +1,4 @@
+﻿  1559.cpp
+C:\Users\20699\source\repos\1218a1\1218a1\1559.cpp(8,3): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\20699\source\repos\1218a1\1218a1\1559.cpp(5,12): warning C4101: “aver”: 未引用的局部变量
+  1218a1.vcxproj -> C:\Users\20699\source\repos\1218a1\x64\Debug\1218a1.exe

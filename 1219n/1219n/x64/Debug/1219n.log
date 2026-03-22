@@ -1,0 +1,3 @@
+﻿  1948.cpp
+C:\Users\20699\source\repos\1219n\1219n\1948.cpp(6,17): warning C4996: 'strlwr': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _strlwr. See online help for details.
+  1219n.vcxproj -> C:\Users\20699\source\repos\1219n\x64\Debug\1219n.exe

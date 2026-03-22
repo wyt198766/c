@@ -1,0 +1,4 @@
+﻿  0931.cpp
+C:\Users\20699\source\repos\1224\1224\0931.cpp(6,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\20699\source\repos\1224\1224\0931.cpp(10,3): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  1224.vcxproj -> C:\Users\20699\source\repos\1224\x64\Debug\1224.exe

@@ -1,0 +1,3 @@
+﻿  2043.cpp
+C:\Users\20699\source\repos\1219s\1219s\2043.cpp(6,2): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  1219s.vcxproj -> C:\Users\20699\source\repos\1219s\x64\Debug\1219s.exe
